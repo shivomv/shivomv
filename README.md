@@ -1,165 +1,77 @@
-<!--Banner-->
-![shivomv Banner Image](./banner1.png)
-
-<!--Night Owl image-->
-<div>
-  <img align="right" width="40%" src="https://owlbertsio-resized.s3.amazonaws.com/Popper.psd.full.png">
-</div>
-
-<!--Header Name-->
-# <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> ɪ'ᴍ Shivom Verma!
-*Software Engineer (Developer / Programmer)*
-<br />
-
-<!--Start Intro-->
-
-### Introduction
-
-<p align="left">
-
-```javascript
-const Introduction = {
-  name: "Shivom Verma",
-  title: "Full Stack Developer",
-  skills: {
-    languages: ["MERN", "PHP", "HTML", "CSS", "JavaScript", "C#", "Python"],
-    expertise: ["RESTful APIs", "Innovative Web Applications"]
-  },
-  education: {
-    degree: "B.Tech",
-    university: "Dr. A.P.J. Abdul Kalam Technical University",
-    graduationYear: 2023
-  },
-  certifications: ["Web Development", "MySQL"]
-};
-
-console.log(Introduction);
-
-  ```
-</p>
-
-## ✨ Lifelong learner 📚
-- 🌱 Embracing each day as a learning opportunity; check my progress on [GeeksforGeeks](https://auth.geeksforgeeks.org/user/sjnverma).
-- 💻 Explore my [Portfolio](https://shivom.great-site.net/) for a closer look at my journey.
-- 📂 View my code repositories on [GitHub](https://github.com/shivomv).
-
-
-<!--Profile Count Badge-->
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=shivomv&label=Profile%20views&color=770677&style=for-the-badge&logo=star" alt="shivomv" style="padding-right:20px;" />
-</p>
-
----
-<br />
-
-<!--Languages and Tools Section-->
-<h2 align="center">Lᴀɴɢᴜᴀɢᴇs ᴀɴᴅ Tᴏᴏʟs</h2>
-<p align="center">
-<img width="500px"  src="https://skillicons.dev/icons?i=js,html,css,react,nodejs,py,express,django,md,mongo,git,vscode,postman&perline=7"  />
-</p>
-<br />
-
-
-<!--Trophies Section-->
-<h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
-<p align="center">
-  <a href="https://github-profile-trophy.vercel.app/?username=shivomv">
-    <img src="https://github-profile-trophy.vercel.app/?username=shivomv&row=2&column=4&margin-w=20&margin-h=20&padding=5" alt="GitHub Trophies">
-  </a>
-</p>
-<br />
-
-<!--Github stats Table-->
-<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
-
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/shivomv">
-          <img align="center" src="https://github-readme-stats.vercel.app/api?username=shivomv&count_private=true&show_icons=true&theme=nightowl" alt="GitHub Stats" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/shivomv">
-          <img align="center" src="https://streak-stats.demolab.com?user=shivomv&theme=nightowl" alt="Streak Stats" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
-      <p align="center">
-        <a href="https://github.com/shivomv/shivomv">
-          <img align="center" width="470" src="https://github-readme-stats.vercel.app/api/pin/?username=shivomv&repo=shivomv&theme=nightowl&show_owner=true" alt="shivomv" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Tᴏᴘ Cᴏɴᴛʀɪʙᴜᴛɪᴏɴs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/shivomv">
-          <img align="center" src="https://github-contributor-stats.vercel.app/api?username=shivomv&limit=3&theme=nightowl&show_owner=true&combine_all_yearly_contributions=true" alt="Top Repo" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-<br />
-
-<!--Contribution Graph-->
-<h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivomv&bg_color=011627&color=79d3c3&line=c792ea&point=ffeb95&area=true&hide_border=false" border-radius="15">
-</div>
 
----
+<!-- HERO BANNER -->
+<img src="./shivom-banner.svg?v=1" alt="Hi, I'm Shivom Verma — Full Stack Developer" width="100%"/>
 
-<h2 align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
+<br/><br/>
 
-<!--STARTS_HERE_QUOTE_CARD-->
-<p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?theme=dark&bg_color=011627&author_color=ffeb95">
-</p>
-<!--ENDS_HERE_QUOTE_CARD-->
+<img src="./shinobi-squad.gif" alt="Shinobi squad animation" width="260"/>
 
-
-
-<!--Contact Section-->
-
-<h2 align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝 </h2>
-<div align="center">
- <a href="https://www.linkedin.com/in/shivom-verma-252012240" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-
-<a href="mailto:shivom.iert@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt=shivom.iert@gmail.com mail style="margin-bottom: 5px;" />
-</a>
-
-<a href="https://www.instagram.com/shivom.verma.182" target="_blank">
-<img src=https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white alt=shivom.verma.182 Instagram style="margin-bottom: 5px;" />
-</a>
-
-<a href="https://twitter.com/shivom261201" target="_blank">
-<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="shivom261201" style="margin-bottom: 5px;" />
-</a>
-</div>
 <br/>
 
-<!-- Buy me a coffee
+<!-- MY NINJA WAY -->
+<img src="./shivom-creed.svg?v=1" alt="My ninja way — what I build" width="100%"/>
+
+<br/><br/>
+
+<!-- JUTSU ARSENAL -->
+<img src="./shivom-arsenal.svg?v=1" alt="Jutsu arsenal — my tech stack" width="100%"/>
+
+<br/><br/>
+
+<!-- NINJA REGISTRATION + MISSION DASHBOARD -->
+<img src="./shivom-card.svg?v=1" alt="Ninja registration card and live GitHub dashboard" width="100%"/>
+
+<br/><br/>
+
+</div>
+
+## 🍥 S-Rank Missions
+
+<table>
+<tr><th>Mission</th><th>What it is</th><th>Jutsu used</th><th align="center">⭐</th></tr>
+<tr><td><a href="https://github.com/shivomv/USB_DONGLE"><b>USB_DONGLE</b></a></td><td>Hardware USB dongle authentication and device security utility</td><td><code>Python</code></td><td align="center"><b>2</b></td></tr>
+<tr><td><a href="https://github.com/shivomv/newadmin"><b>newadmin</b></a></td><td>Modern responsive admin dashboard UI &amp; layout components</td><td><code>CSS</code> <code>HTML</code></td><td align="center"><b>2</b></td></tr>
+<tr><td><a href="https://github.com/shivomv/poojahospital"><b>poojahospital</b></a></td><td>Hospital management web interface &amp; patient service portal</td><td><code>CSS</code> <code>HTML</code></td><td align="center"><b>1</b></td></tr>
+<tr><td><a href="https://github.com/shivomv/SSO"><b>SSO</b></a></td><td>Single Sign-On (SSO) authentication system across multiple apps</td><td><code>JavaScript</code></td><td align="center"><b>1</b></td></tr>
+<tr><td><a href="https://github.com/shivomv/encryption"><b>encryption</b></a></td><td>Cryptographic hashing implementations for SHA-1, MD5, and SHA-2</td><td><code>C#</code></td><td align="center"><b>1</b></td></tr>
+<tr><td><a href="https://github.com/shivomv/FaceAPI"><b>FaceAPI</b></a></td><td>Face detection and recognition integration for web applications</td><td><code>JavaScript</code></td><td align="center"><b>1</b></td></tr>
+</table>
+
 <div align="center">
-<a href="https://www.buymeacoffee.com/shivomv" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 40px !important;width: 200px !important;" ></a>
-</div> -->
 
+<a href="https://github.com/shivomv?tab=repositories"><b>→ See all 53 repositories</b></a>
 
-<!--Footer-->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=65&section=footer"/>
-</p>
+<br/><br/>
 
+<img src="./rasengan-sprint.gif" alt="Shinobi running with a rasengan" width="150"/>
+
+### 🌃 My contribution village
+
+*Every commit raises another building — rebuilt automatically every day.*
+
+<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution city" width="100%"/>
+
+<br/><br/>
+
+<!-- JOIN THE SQUAD -->
+<img src="./shivom-connect.svg?v=1" alt="Let's connect" width="100%"/>
+
+<a href="https://github.com/shivomv"><img src="https://img.shields.io/badge/GitHub-ff7a1a?style=for-the-badge&logo=github&logoColor=0b0d13" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/shivom-verma-252012240"><img src="https://img.shields.io/badge/LinkedIn-4aa8ff?style=for-the-badge&logo=linkedin&logoColor=0b0d13" alt="LinkedIn"/></a>
+<a href="mailto:shivom.iert@gmail.com"><img src="https://img.shields.io/badge/Email-e2383f?style=for-the-badge&logo=gmail&logoColor=0b0d13" alt="Email"/></a>
+<a href="https://www.instagram.com/shivom.verma.182"><img src="https://img.shields.io/badge/Instagram-c77dff?style=for-the-badge&logo=instagram&logoColor=0b0d13" alt="Instagram"/></a>
+<a href="https://twitter.com/shivom261201"><img src="https://img.shields.io/badge/X-ffb52e?style=for-the-badge&logo=x&logoColor=0b0d13" alt="X"/></a>
+<a href="https://shivom.great-site.net/"><img src="https://img.shields.io/badge/Portfolio-2fd48a?style=for-the-badge&logo=googlechrome&logoColor=0b0d13" alt="Portfolio"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=shivomv&color=ff7a1a&style=for-the-badge&label=VISITORS" alt="Profile views"/>
+
+<br/>
+
+<img src="./konoha-walk.gif" alt="Chibi shinobi walking" width="90"/>
+
+**Dattebayo — keep coding, keep shipping.** 🍥
+
+</div>
